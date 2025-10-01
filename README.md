@@ -7,7 +7,7 @@ A C# .NET Windows Forms application that reads and displays temperature and humi
 - Data Logging: Timestamped log of all sensor readings
 - Multiple COM Port Support: Automatic detection of available serial ports
 - User-friendly Interface: Organized with group boxes and clear labels
-## Hardware Requirements
+# Hardware Requirements
 ## Components Needed
 - Arduino Uno (or compatible board)
 - DHT11 Temperature and Humidity Sensor
