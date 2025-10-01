@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arduino_dht11_monitor", "arduino_dht11_monitor\arduino_dht11_monitor.csproj", "{99610D43-C783-4C25-ACEE-A9559A1811B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99610D43-C783-4C25-ACEE-A9559A1811B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99610D43-C783-4C25-ACEE-A9559A1811B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99610D43-C783-4C25-ACEE-A9559A1811B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99610D43-C783-4C25-ACEE-A9559A1811B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC3F4EED-13FE-47EA-805C-9C428C692C46}
+	EndGlobalSection
+EndGlobal
